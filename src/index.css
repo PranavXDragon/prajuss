@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 45 32% 98%;
+    --foreground: 220 28% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 28% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 28% 12%;
+
+    --primary: 18 84% 41%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 40 35% 93%;
+    --secondary-foreground: 220 28% 12%;
+
+    --muted: 35 28% 94%;
+    --muted-foreground: 220 12% 40%;
+
+    --accent: 40 92% 56%;
+    --accent-foreground: 220 28% 12%;
+
+    --destructive: 0 78% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 32 20% 86%;
+    --input: 32 20% 86%;
+    --ring: 18 84% 41%;
+
+    --radius: 0.8rem;
+
+    --hero-gradient-start: 18 84% 41%;
+    --hero-gradient-end: 28 95% 52%;
+    --price-color: 220 28% 12%;
+    --sale-color: 0 78% 50%;
+    --rating-color: 40 92% 56%;
+
+    --shadow-soft: 0 2px 10px rgba(25, 23, 18, 0.08);
+    --shadow-medium: 0 6px 24px rgba(25, 23, 18, 0.12);
+    --shadow-strong: 0 12px 36px rgba(25, 23, 18, 0.18);
+
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-spring: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .dark {
+    --background: 215 25% 10%;
+    --foreground: 40 30% 94%;
+
+    --card: 216 24% 14%;
+    --card-foreground: 40 30% 94%;
+
+    --popover: 216 24% 14%;
+    --popover-foreground: 40 30% 94%;
+
+    --primary: 28 93% 56%;
+    --primary-foreground: 220 28% 12%;
+
+    --secondary: 216 20% 20%;
+    --secondary-foreground: 40 30% 94%;
+
+    --muted: 216 20% 20%;
+    --muted-foreground: 40 10% 68%;
+
+    --accent: 40 92% 56%;
+    --accent-foreground: 220 28% 12%;
+
+    --destructive: 0 72% 56%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 216 20% 26%;
+    --input: 216 20% 26%;
+    --ring: 28 93% 56%;
+
+    --hero-gradient-start: 215 30% 15%;
+    --hero-gradient-end: 220 32% 20%;
+    --price-color: 40 30% 94%;
+    --sale-color: 0 72% 56%;
+    --rating-color: 40 92% 56%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Manrope", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Fraunces", serif;
+  }
+}
