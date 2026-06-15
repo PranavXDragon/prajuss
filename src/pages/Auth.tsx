@@ -65,7 +65,7 @@ const Auth = () => {
               {mode === "signin" ? "Sign in to manage orders and wishlist." : "Create an account to save your progress."}
             </p>
             {!isSupabaseConfigured && (
-              <p className="mt-2 text-sm text-destructive">Supabase env vars are missing. Add them in your `.env` file.</p>
+              <p className="mt-2 text-sm text-amber-600">Local storage sign-in is enabled for this demo. You can create an account and sign in without Supabase env vars.</p>
             )}
           </div>
 
